@@ -1,0 +1,108 @@
+{
+  "Archives": [
+    {
+      "Chemistry": "VDM",
+      "Archive": "01_VDM/Source_Code/vdnamic-main.zip",
+      "Bytes": 10663949,
+      "SHA256": "a416475bf02bac27177f6e0ffc61681bf52e3fa256d03fc24023d6513152ea7a"
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive": "02_xVDM/Source_Code/xVDM-main.zip",
+      "Bytes": 619321,
+      "SHA256": "22a0cf6ca1968c554b22791a9777c39d6c859a1503ca343eeb386e642050d0d3"
+    }
+  ],
+  "Matched_files": [
+    {
+      "Chemistry": "VDM",
+      "Archive_member": "vdnamic-main/SAMPLE_DIRECTORY/cdna_sample/lib.settings",
+      "SHA256": "417750f84b0b8855d670f696be4a88ebde9c691103b35e4036fcc49e8adf490a",
+      "Matching_lines": 1
+    },
+    {
+      "Chemistry": "VDM",
+      "Archive_member": "vdnamic-main/SAMPLE_DIRECTORY/cdna_sample/lib.settings_with_genome_alignments.settings",
+      "SHA256": "747a131209d723b6bed0a1d5cf8f05fe148a3b1f1d8475ffd9cea93239029b52",
+      "Matching_lines": 1
+    },
+    {
+      "Chemistry": "VDM",
+      "Archive_member": "vdnamic-main/SAMPLE_DIRECTORY/test_directory/vdnamic_fastq_sim_patched.py",
+      "SHA256": "54ba1fbe08fd8d01d7aff0ef4e9b041e84286411f29a4a02a8b1282d7f85b4ce",
+      "Matching_lines": 11
+    },
+    {
+      "Chemistry": "VDM",
+      "Archive_member": "vdnamic-main/dnamicOps.py",
+      "SHA256": "4bbb05652b5549db23130a01d2d9f93d3c4128bd3bdc465419be676d3920d3a4",
+      "Matching_lines": 5
+    },
+    {
+      "Chemistry": "VDM",
+      "Archive_member": "vdnamic-main/filter_sam.awk",
+      "SHA256": "79bc0503272b3ffae7603b072b7d2575e017d12b4d790f2bbd5ca8cf879daa59",
+      "Matching_lines": 10
+    },
+    {
+      "Chemistry": "VDM",
+      "Archive_member": "vdnamic-main/libOps.py",
+      "SHA256": "958751509ea3b80158a6d7b8954229df46e3d7c63862aa5c6d4575156f570da9",
+      "Matching_lines": 25
+    },
+    {
+      "Chemistry": "VDM",
+      "Archive_member": "vdnamic-main/masterProcesses.py",
+      "SHA256": "e84a17e77b3c7f4f65d7fdea77bdafcfd51a4805ef16050ee87591671779de3d",
+      "Matching_lines": 2
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/dnamicOps.py",
+      "SHA256": "1176dff810de47f480e29ea0413df4eb6287e7bfce5729637a69fd9883e54607",
+      "Matching_lines": 13
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/filter_sam.awk",
+      "SHA256": "8d87d65a8447038ddc9684ba53afb07162adae98ec59e8b6e01c4ed667aef080",
+      "Matching_lines": 10
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/libOps.py",
+      "SHA256": "11fc09b1a69a8f8233dabba0f4602fbea97955bdb45a570966c31589b0f5205d",
+      "Matching_lines": 26
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/masterProcesses.py",
+      "SHA256": "eeb46d95e837e6ae517cb208025234f2321af9bcc79aafd01450cbe446ba33fd",
+      "Matching_lines": 6
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/sample/test_directory/cdna.lib.settings",
+      "SHA256": "4a9c9b25180ba8f2df8178cc922bda3e02f6b715bdb0cc7acfabd53c358171ef",
+      "Matching_lines": 1
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/sample/test_directory/vdnamic_fastq_sim.py",
+      "SHA256": "df74ba8d2217c82ee8d347c859c919caa712ff1fadb443e339607f01d373e34f",
+      "Matching_lines": 13
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/sub_consensus.awk",
+      "SHA256": "0b4c9aa3e93292d62d30e19db6e108d8886d0b276392d0a18d76ae9015cba1c4",
+      "Matching_lines": 2
+    },
+    {
+      "Chemistry": "xVDM",
+      "Archive_member": "xVDM-main/xvdm-figure_scripts/ann.py",
+      "SHA256": "6020729a902771c1c38230c090a9e3d4a428c7f631f7d80ff5005cbcdc772d6f",
+      "Matching_lines": 34
+    }
+  ]
+}

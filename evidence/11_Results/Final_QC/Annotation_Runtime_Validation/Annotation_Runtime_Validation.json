@@ -1,0 +1,49 @@
+{
+  "Validation_timestamp_UTC": "2026-12-12T04:43:57.754993+00:00",
+  "Corrected_source_SHA256": "011f312dd13f27aab0e55b65095cdccb99384a46ad59708c61181c3322fd5650",
+  "Isolated_source_SHA256": "a47e0c996cb28bde29db0819e79ae57b4948d40d49795129bdc843c4c6fe642e",
+  "Reference_GTF_SHA256": "002dee776058985d65ff6d472a3fce36df7e0aef6ae8bfe65d4ac833e55a82da",
+  "Python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "Pandas_version": "2.2.3",
+  "Execution_return_code": 0,
+  "Execution_seconds": 48.59817934036255,
+  "Protected_files_checked": 15,
+  "Original_files_unchanged": true,
+  "Comparisons": [
+    {
+      "Dataset": "Baseline",
+      "Table": "Genomic_annotation",
+      "Rows_compared": 23438,
+      "Columns_compared": 27,
+      "Unannotated_contig_records": 205,
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Flanks",
+      "Table": "Genomic_annotation",
+      "Rows_compared": 2252,
+      "Columns_compared": 27,
+      "Unannotated_contig_records": 22,
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Baseline",
+      "Table": "Specimen_summary",
+      "Rows_compared": 4,
+      "Columns_compared": 8,
+      "Unannotated_contig_records": null,
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Flanks",
+      "Table": "Specimen_summary",
+      "Rows_compared": 4,
+      "Columns_compared": 8,
+      "Unannotated_contig_records": null,
+      "Status": "PASS"
+    }
+  ],
+  "STAR_alignment_repeated": false,
+  "Corrected_implementation_runtime": "PASS",
+  "Overall_status": "PASS"
+}

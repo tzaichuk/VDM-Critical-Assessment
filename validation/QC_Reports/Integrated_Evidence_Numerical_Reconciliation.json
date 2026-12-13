@@ -1,0 +1,66 @@
+{
+  "Stage": "41b.4b.3f.1",
+  "Execution": {
+    "Script": "102_integrate.py",
+    "Return_code": 0,
+    "Elapsed_seconds": 1.94,
+    "Status": "PASS"
+  },
+  "Tables_compared": 3,
+  "Tables_passed": 3,
+  "Exact_content_matches": 3,
+  "Numerically_equivalent": 0,
+  "Results": [
+    {
+      "File": "Integrated_Pilot_Specimen_Evidence.csv",
+      "Original_SHA256": "27ba109f0974189c150594c74950d4b2808c29f344174833dd83e19f978cc0be",
+      "Regenerated_SHA256": "27ba109f0974189c150594c74950d4b2808c29f344174833dd83e19f978cc0be",
+      "Original_shape": [
+        4,
+        43
+      ],
+      "Regenerated_shape": [
+        4,
+        43
+      ],
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Integrated_Pilot_Pooled_Evidence.csv",
+      "Original_SHA256": "0f87cc291ba1a62585dc07439774fac2436809598ff7d2b1ba8eedc5ab5a6bb9",
+      "Regenerated_SHA256": "0f87cc291ba1a62585dc07439774fac2436809598ff7d2b1ba8eedc5ab5a6bb9",
+      "Original_shape": [
+        2,
+        34
+      ],
+      "Regenerated_shape": [
+        2,
+        34
+      ],
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Integrated_Pilot_Comparison.csv",
+      "Original_SHA256": "ed9fe4756f7f09c4fd3eab6a4cb6039ec71fd6e6abd26680abc40feee423aca7",
+      "Regenerated_SHA256": "ed9fe4756f7f09c4fd3eab6a4cb6039ec71fd6e6abd26680abc40feee423aca7",
+      "Original_shape": [
+        15,
+        7
+      ],
+      "Regenerated_shape": [
+        15,
+        7
+      ],
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    }
+  ],
+  "Manifest_inventory": {
+    "File": "Integrated_Pilot_Evidence_Manifest.json",
+    "Original_exists": true,
+    "Regenerated_exists": true
+  },
+  "Status": "PASS"
+}

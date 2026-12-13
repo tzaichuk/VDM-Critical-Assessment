@@ -1,0 +1,9 @@
+Chemistry,Specimen,Subset,Original_reads,Baseline_FASTA_reads,Pass_min25,Homopolymer_positive_reads,Parents_with_eligible_flanks,Eligible_flank_fragments,Parents_without_eligible_flanks
+VDM,zf1,All_reads,10000,9406,8502,8,8,10,0
+VDM,zf1,Both_Q30,7567,7087,6381,1,1,1,0
+VDM,zf2,All_reads,10000,9054,7976,3,3,4,0
+VDM,zf2,Both_Q30,7223,6497,5646,1,1,2,0
+xVDM,zf7,All_reads,10000,9931,9876,2030,2029,3012,1
+xVDM,zf7,Both_Q30,7346,7296,7251,854,853,1247,1
+xVDM,zf8,All_reads,10000,9944,9899,1780,1780,2632,0
+xVDM,zf8,Both_Q30,7541,7503,7471,783,783,1122,0

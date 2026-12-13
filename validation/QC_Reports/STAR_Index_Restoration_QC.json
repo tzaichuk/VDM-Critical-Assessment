@@ -1,0 +1,142 @@
+{
+  "STAR_version": "2.7.11b",
+  "Assembly": "GRCz11",
+  "Ensembl_release": 109,
+  "Filename_corrections": {
+    "Genome": "Genome.part",
+    "SA": "SA.part"
+  },
+  "Files": [
+    {
+      "File": "Genome",
+      "Source_filename": "Genome.part",
+      "Bytes": 1644502986,
+      "Expected_SHA256": "81d9cc6d6576e2ed9c2c0f5f1fbebee2c6df1d1c1cbeb91a8dbbbc780c9cfc05",
+      "Observed_SHA256": "81d9cc6d6576e2ed9c2c0f5f1fbebee2c6df1d1c1cbeb91a8dbbbc780c9cfc05",
+      "Status": "PASS"
+    },
+    {
+      "File": "Log.out",
+      "Source_filename": "Log.out",
+      "Bytes": 109885,
+      "Expected_SHA256": "6eae2575bf032c4e240a2c0c6a5cdc59ac816ea7a92f6d8cf7f095fe7281dea5",
+      "Observed_SHA256": "6eae2575bf032c4e240a2c0c6a5cdc59ac816ea7a92f6d8cf7f095fe7281dea5",
+      "Status": "PASS"
+    },
+    {
+      "File": "SA",
+      "Source_filename": "SA.part",
+      "Bytes": 3165439760,
+      "Expected_SHA256": "81bace48f7ba19bde523a553b13534f41400c4275e064c801a9f86f6b1ca9d14",
+      "Observed_SHA256": "81bace48f7ba19bde523a553b13534f41400c4275e064c801a9f86f6b1ca9d14",
+      "Status": "PASS"
+    },
+    {
+      "File": "SAindex",
+      "Source_filename": "SAindex",
+      "Bytes": 97867203,
+      "Expected_SHA256": "315bbe6518cb4b806aba88d59bdb3fc2a112bbbc5a067698453599130cff2c14",
+      "Observed_SHA256": "315bbe6518cb4b806aba88d59bdb3fc2a112bbbc5a067698453599130cff2c14",
+      "Status": "PASS"
+    },
+    {
+      "File": "chrLength.txt",
+      "Source_filename": "chrLength.txt",
+      "Bytes": 5882,
+      "Expected_SHA256": "ae5290ea242a3059b12556d12f239d54661af9fb483d903b3c80da5db4418ea8",
+      "Observed_SHA256": "ae5290ea242a3059b12556d12f239d54661af9fb483d903b3c80da5db4418ea8",
+      "Status": "PASS"
+    },
+    {
+      "File": "chrName.txt",
+      "Source_filename": "chrName.txt",
+      "Bytes": 10706,
+      "Expected_SHA256": "b56a485ec22caada2f0ee49d7a60c74b3c4aa023aa2005043525395686d615cb",
+      "Observed_SHA256": "b56a485ec22caada2f0ee49d7a60c74b3c4aa023aa2005043525395686d615cb",
+      "Status": "PASS"
+    },
+    {
+      "File": "chrNameLength.txt",
+      "Source_filename": "chrNameLength.txt",
+      "Bytes": 16588,
+      "Expected_SHA256": "a45b9601d65829f59578a44079ea9eded1408fb3b81b8fbe45151d1b9bacc8a4",
+      "Observed_SHA256": "a45b9601d65829f59578a44079ea9eded1408fb3b81b8fbe45151d1b9bacc8a4",
+      "Status": "PASS"
+    },
+    {
+      "File": "chrStart.txt",
+      "Source_filename": "chrStart.txt",
+      "Bytes": 10905,
+      "Expected_SHA256": "89ef9e725bef32e5979969a2f28e79312c2de325c1823d37d8fa0c61b422008e",
+      "Observed_SHA256": "89ef9e725bef32e5979969a2f28e79312c2de325c1823d37d8fa0c61b422008e",
+      "Status": "PASS"
+    },
+    {
+      "File": "exonGeTrInfo.tab",
+      "Source_filename": "exonGeTrInfo.tab",
+      "Bytes": 16281861,
+      "Expected_SHA256": "0f7a44a862ea5af2178b6a4c15e2190af7184ecac711240357f9f5b48c874bfa",
+      "Observed_SHA256": "0f7a44a862ea5af2178b6a4c15e2190af7184ecac711240357f9f5b48c874bfa",
+      "Status": "PASS"
+    },
+    {
+      "File": "exonInfo.tab",
+      "Source_filename": "exonInfo.tab",
+      "Bytes": 7068115,
+      "Expected_SHA256": "d8f6cd96f3bcd3ee3633f20af355eaeeef43462b02104974ba1ecd96a796da92",
+      "Observed_SHA256": "d8f6cd96f3bcd3ee3633f20af355eaeeef43462b02104974ba1ecd96a796da92",
+      "Status": "PASS"
+    },
+    {
+      "File": "geneInfo.tab",
+      "Source_filename": "geneInfo.tab",
+      "Bytes": 1350038,
+      "Expected_SHA256": "820e9c3826f94d8f78da117786abbcfc0ad157782092e776a833b41728e0d69b",
+      "Observed_SHA256": "820e9c3826f94d8f78da117786abbcfc0ad157782092e776a833b41728e0d69b",
+      "Status": "PASS"
+    },
+    {
+      "File": "genomeParameters.txt",
+      "Source_filename": "genomeParameters.txt",
+      "Bytes": 929,
+      "Expected_SHA256": "811b91367db1f9ab586fa0b702effc3cce3d8e8935b1689bb88082c5106df818",
+      "Observed_SHA256": "811b91367db1f9ab586fa0b702effc3cce3d8e8935b1689bb88082c5106df818",
+      "Status": "PASS"
+    },
+    {
+      "File": "sjdbInfo.txt",
+      "Source_filename": "sjdbInfo.txt",
+      "Bytes": 7170878,
+      "Expected_SHA256": "48e2d67f8b5f4559dbfb7063375dd65580f2b08ffed351c1efe30a0d2ce35041",
+      "Observed_SHA256": "48e2d67f8b5f4559dbfb7063375dd65580f2b08ffed351c1efe30a0d2ce35041",
+      "Status": "PASS"
+    },
+    {
+      "File": "sjdbList.fromGTF.out.tab",
+      "Source_filename": "sjdbList.fromGTF.out.tab",
+      "Bytes": 7040267,
+      "Expected_SHA256": "348aa2681ccf298278e0f03760cff8103fe3501c4f5f37a79a286837cbb9384b",
+      "Observed_SHA256": "348aa2681ccf298278e0f03760cff8103fe3501c4f5f37a79a286837cbb9384b",
+      "Status": "PASS"
+    },
+    {
+      "File": "sjdbList.out.tab",
+      "Source_filename": "sjdbList.out.tab",
+      "Bytes": 5594919,
+      "Expected_SHA256": "d0bf2c996dae3b8040fb494e85d8eddd956ca9c19c91f7cea56b1d966b9eaa7f",
+      "Observed_SHA256": "d0bf2c996dae3b8040fb494e85d8eddd956ca9c19c91f7cea56b1d966b9eaa7f",
+      "Status": "PASS"
+    },
+    {
+      "File": "transcriptInfo.tab",
+      "Source_filename": "transcriptInfo.tab",
+      "Bytes": 3925376,
+      "Expected_SHA256": "b9743dd71ccf4f41d0ac1770e972db518a79017b839ba6ba99ca56d29cb28372",
+      "Observed_SHA256": "b9743dd71ccf4f41d0ac1770e972db518a79017b839ba6ba99ca56d29cb28372",
+      "Status": "PASS"
+    }
+  ],
+  "Total_bytes": 4956396298,
+  "Elapsed_minutes": 2.13,
+  "Status": "PASS"
+}

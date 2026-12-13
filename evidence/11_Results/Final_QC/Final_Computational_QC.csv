@@ -1,0 +1,42 @@
+Check,Status,Detail
+Expected GTF contig count,PASS,26
+Baseline: unannotated-contig classification,REVIEW,"Annotation rows=23,438; absent gene contigs=205; misclassified=205"
+Flanks: unannotated-contig classification,REVIEW,"Annotation rows=2,252; absent gene contigs=22; misclassified=22"
+Baseline: NM consistency,REVIEW,Discrepant loci=3
+Baseline: calculated sequence identity,PASS,Discrepant loci=0
+Baseline: aligned query length,PASS,Discrepant loci=0
+Baseline: aligned-fraction calculation,PASS,Discrepant loci=0
+Baseline: valid metric ranges,PASS,Invalid loci=0
+Baseline: Diagnostic threshold,PASS,"Passing loci=117,198; disagreements=0"
+Baseline: Intermediate threshold,PASS,"Passing loci=78,127; disagreements=0"
+Baseline: Stringent threshold,PASS,"Passing loci=68,755; disagreements=0"
+Baseline: High_confidence threshold,PASS,"Passing loci=49,492; disagreements=0"
+Flanks: NM consistency,PASS,Discrepant loci=0
+Flanks: calculated sequence identity,PASS,Discrepant loci=0
+Flanks: aligned query length,PASS,Discrepant loci=0
+Flanks: aligned-fraction calculation,PASS,Discrepant loci=0
+Flanks: valid metric ranges,PASS,Invalid loci=0
+Flanks: Diagnostic threshold,PASS,"Passing loci=25,771; disagreements=0"
+Flanks: Intermediate threshold,PASS,"Passing loci=5,871; disagreements=0"
+Flanks: Stringent threshold,PASS,"Passing loci=4,319; disagreements=0"
+Flanks: High_confidence threshold,PASS,"Passing loci=2,237; disagreements=0"
+Baseline parent-read count,PASS,"Parents=40,000"
+Baseline parent identifiers unique,PASS,"Unique parents=40,000"
+Flank alignment identifiers unique,PASS,"Flank records=6,491"
+All flank parents present in baseline,PASS,Unmatched flank parents=0
+Original Q30 parent-read count,PASS,"Q30 parents=29,677"
+All flank parents homopolymer-positive,PASS,"Homopolymer-positive parents=3,821"
+Parent metadata consistency: Chemistry,PASS,Disagreements=0
+Parent metadata consistency: Specimen,PASS,Disagreements=0
+Parent metadata consistency: Run,PASS,Disagreements=0
+Parent metadata consistency: Both_Q30,PASS,Disagreements=0
+Baseline: locus identifiers traceable,PASS,"Mapped loci=117,779"
+Baseline: annotation identifiers traceable,PASS,"Annotation rows=23,438"
+Flanks: locus identifiers traceable,PASS,"Mapped loci=26,053"
+Flanks: annotation identifiers traceable,PASS,"Annotation rows=2,252"
+VDM: pooled original read count,PASS,20000
+VDM: pooled Q30 denominator,PASS,14790
+xVDM: pooled original read count,PASS,20000
+xVDM: pooled Q30 denominator,PASS,14887
+All integrated pooled counts agree,PASS,Metrics checked=30; disagreements=0
+All integrated pooled percentages agree,PASS,Maximum absolute difference=0.00000000 percentage points

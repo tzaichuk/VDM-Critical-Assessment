@@ -1,0 +1,173 @@
+{
+  "Stage": "41b.4b.3d.4b",
+  "Execution": {
+    "Script": "091_annotation.py",
+    "Script_SHA256": "15f45f132b8c26dcbdd18309a04e331fa5412ade3519a0a12ea700f1beaa9713",
+    "Return_code": 0,
+    "Elapsed_seconds": 42.69,
+    "GTF_SHA256": "002dee776058985d65ff6d472a3fce36df7e0aef6ae8bfe65d4ac833e55a82da",
+    "Status": "PASS"
+  },
+  "GTF_gene_records": 32057,
+  "GTF_gene_contigs": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "2",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "MT"
+  ],
+  "Table_comparisons": 8,
+  "Table_comparisons_passed": 8,
+  "Comparisons": [
+    {
+      "File": "Baseline_Genomic_Annotation.csv.gz",
+      "Reference": "Independent_correction",
+      "Reference_content_SHA256": "2f7aa213cee18bfa3f1d8df71eed63fd3f618eda4a8f24f142206f8cb6290e87",
+      "Regenerated_content_SHA256": "4172e8bd14a390bcc0201d267f28f01dddb0b727efdd8ae19e1b309293c7b283",
+      "Reference_shape": [
+        23438,
+        27
+      ],
+      "Regenerated_shape": [
+        23438,
+        27
+      ],
+      "Status": "PASS",
+      "Comparison": "Numerically equivalent"
+    },
+    {
+      "File": "Baseline_Genomic_Annotation.csv.gz",
+      "Reference": "Corrected_runtime",
+      "Reference_content_SHA256": "4172e8bd14a390bcc0201d267f28f01dddb0b727efdd8ae19e1b309293c7b283",
+      "Regenerated_content_SHA256": "4172e8bd14a390bcc0201d267f28f01dddb0b727efdd8ae19e1b309293c7b283",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Baseline_Genomic_Annotation_Summary.csv",
+      "Reference": "Independent_correction",
+      "Reference_content_SHA256": "0a3905d003a8790275bcda611129cfffc74ab8a45c6f4bd086388c157208bdc0",
+      "Regenerated_content_SHA256": "0a3905d003a8790275bcda611129cfffc74ab8a45c6f4bd086388c157208bdc0",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Baseline_Genomic_Annotation_Summary.csv",
+      "Reference": "Corrected_runtime",
+      "Reference_content_SHA256": "0a3905d003a8790275bcda611129cfffc74ab8a45c6f4bd086388c157208bdc0",
+      "Regenerated_content_SHA256": "0a3905d003a8790275bcda611129cfffc74ab8a45c6f4bd086388c157208bdc0",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Flanks_Genomic_Annotation.csv.gz",
+      "Reference": "Independent_correction",
+      "Reference_content_SHA256": "2eed69a7cce5f48eeae941fe1951f66841e92f71075842e143c26859bd5991f8",
+      "Regenerated_content_SHA256": "21ec180a98915cd9285dd8fcfb694f55e57ba4430517dbdd9adce88bc17bdef0",
+      "Reference_shape": [
+        2252,
+        27
+      ],
+      "Regenerated_shape": [
+        2252,
+        27
+      ],
+      "Status": "PASS",
+      "Comparison": "Numerically equivalent"
+    },
+    {
+      "File": "Flanks_Genomic_Annotation.csv.gz",
+      "Reference": "Corrected_runtime",
+      "Reference_content_SHA256": "21ec180a98915cd9285dd8fcfb694f55e57ba4430517dbdd9adce88bc17bdef0",
+      "Regenerated_content_SHA256": "21ec180a98915cd9285dd8fcfb694f55e57ba4430517dbdd9adce88bc17bdef0",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Flanks_Genomic_Annotation_Summary.csv",
+      "Reference": "Independent_correction",
+      "Reference_content_SHA256": "239389d631a3c142c87e08f4ecdfc2457e12ec9e85ab64c6bf999eeca6c9261a",
+      "Regenerated_content_SHA256": "239389d631a3c142c87e08f4ecdfc2457e12ec9e85ab64c6bf999eeca6c9261a",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Flanks_Genomic_Annotation_Summary.csv",
+      "Reference": "Corrected_runtime",
+      "Reference_content_SHA256": "239389d631a3c142c87e08f4ecdfc2457e12ec9e85ab64c6bf999eeca6c9261a",
+      "Regenerated_content_SHA256": "239389d631a3c142c87e08f4ecdfc2457e12ec9e85ab64c6bf999eeca6c9261a",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    }
+  ],
+  "Category_verification": [
+    {
+      "Dataset": "Baseline",
+      "Records": 23438,
+      "Expected_counts": {
+        "Predominantly_exonic": 15247,
+        "Predominantly_intronic": 3905,
+        "Intergenic": 3490,
+        "Partial_exonic": 317,
+        "Ambiguous_exonic": 214,
+        "Partial_genic": 60,
+        "Unannotated_contig": 205
+      },
+      "Observed_counts": {
+        "Predominantly_exonic": 15247,
+        "Predominantly_intronic": 3905,
+        "Intergenic": 3490,
+        "Partial_exonic": 317,
+        "Ambiguous_exonic": 214,
+        "Unannotated_contig": 205,
+        "Partial_genic": 60
+      },
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Flanks",
+      "Records": 2252,
+      "Expected_counts": {
+        "Predominantly_exonic": 992,
+        "Predominantly_intronic": 659,
+        "Intergenic": 498,
+        "Partial_exonic": 32,
+        "Ambiguous_exonic": 17,
+        "Partial_genic": 32,
+        "Unannotated_contig": 22
+      },
+      "Observed_counts": {
+        "Predominantly_exonic": 992,
+        "Predominantly_intronic": 659,
+        "Intergenic": 498,
+        "Partial_exonic": 32,
+        "Partial_genic": 32,
+        "Unannotated_contig": 22,
+        "Ambiguous_exonic": 17
+      },
+      "Status": "PASS"
+    }
+  ],
+  "Status": "PASS"
+}

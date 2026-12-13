@@ -1,0 +1,119 @@
+{
+  "Stage": "41b.4b.4a",
+  "Created_UTC": "2026-12-12T21:35:09.323669+00:00",
+  "Validation_scope": "Reproduction from preserved pilot FASTQ inputs and verified prebuilt STAR index",
+  "QC_reports": 16,
+  "Reports": [
+    {
+      "File": "Alignment_Confidence_Execution_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "5730cc1548e0d446f7a2247c861aa500c040d0260153ecbaaa714bbb7182dd25"
+    },
+    {
+      "File": "Alignment_Confidence_Parent_Reconciliation.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "be3108e04f14d6b847248d5d65dfc23e228da9ea6814b2ebd71e372e68a74fcb"
+    },
+    {
+      "File": "Architecture_Manifest_Reconciliation.json",
+      "Recorded_status": "REVIEW",
+      "Effective_status": "PASS_WITH_RESOLUTION",
+      "SHA256": "4d10cdb9357d14be7a46b9f67d5c57969e70b2f7f8ca43d3ab5a9e0303ef4042"
+    },
+    {
+      "File": "Corrected_Annotation_Execution_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "0890aa34fe684b0e5fc49be816f34d61e2eeb76e892412ae566daa2fe7c7909a"
+    },
+    {
+      "File": "Corrected_Annotation_Numerical_Reconciliation.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "a24c21a9d92f61ac971931c21661cb1be61afb063aceee0f4dc7b3d5d7813ad4"
+    },
+    {
+      "File": "Integrated_Evidence_Execution_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "3426d81b8447affea743a8cefdc2abd3f5d155c88cc5c93ee8b6a98c101ca0b4"
+    },
+    {
+      "File": "Integrated_Evidence_Numerical_Reconciliation.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "ecb4035a4b0e33e7a4a31b95f2f3a0c8819226875180772cb6330cea26638699"
+    },
+    {
+      "File": "Pilot_FASTQ_Integrity_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "ca179d222a97b0a3baaed4fbaf7eaf46b89de5c5175065cd1ce15c214db6a1b5"
+    },
+    {
+      "File": "STAR_Alignment_Execution_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "2514116e4a99294b1080f198a74cd5278aca9197147ba93713da0db154427b77"
+    },
+    {
+      "File": "STAR_Alignment_Numerical_Reconciliation.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "c388d8c782e3a00d7589910692824cac06bc8447b9cc51a1aedf2a87afa8449d"
+    },
+    {
+      "File": "STAR_Index_Restoration_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "ee1ca243ede4825123ad96b3974c868a671fc23f293f23232017ee7343c77ca1"
+    },
+    {
+      "File": "STAR_Manifest_Discrepancy_Resolution.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "3394d2cdb798d1da0e418f60edf801e7871dc0f8587d2e636122fe32073ac187"
+    },
+    {
+      "File": "Transcript_Evidence_Execution_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "5509b1a0323d89ca80b8606d203ffa6f1d800d81ff6c04124af1c78bedf11558"
+    },
+    {
+      "File": "Transcript_Evidence_Numerical_Reconciliation.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "d295f5f11a3c3cc4b191405329dcd2cbde3b07e776a761867751875c7aad5659"
+    },
+    {
+      "File": "Upstream_Read_Analysis_QC.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "1cdd8abceecdf603e9584de68124bcf5005ff58255c06f390a334d54ebfb69ef"
+    },
+    {
+      "File": "Upstream_Read_Numerical_Reconciliation.json",
+      "Recorded_status": "PASS",
+      "Effective_status": "PASS",
+      "SHA256": "b4e7877a9e63a2cee04d79b5802073fb1a21ecf5f8db99db4c101fb655dc41f5"
+    }
+  ],
+  "Unresolved_analytical_discrepancies": 0,
+  "Excluded_from_isolated_execution": [
+    "Fresh public sequencing metadata retrieval",
+    "Fresh pilot FASTQ acquisition",
+    "Fresh reference genome acquisition",
+    "Reference compatibility script rerun",
+    "STAR index regeneration"
+  ],
+  "Scientific_limitations": [
+    "Computational reproduction is not independent biological validation",
+    "Four pilot specimens, two per chemistry",
+    "Sequential pilot read subsets are not random samples of complete libraries",
+    "Read-level evidence does not establish absolute endogenous RNA recovery"
+  ],
+  "Status": "PASS"
+}

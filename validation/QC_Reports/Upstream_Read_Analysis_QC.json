@@ -1,0 +1,30 @@
+{
+  "Stage": "41b.4b.3c.1",
+  "Scripts": [
+    {
+      "Script": "050_architecture.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 12.52,
+      "Status": "PASS"
+    },
+    {
+      "Script": "052_polya.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 15.27,
+      "Status": "PASS"
+    },
+    {
+      "Script": "058_homopolymer.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 15.94,
+      "Status": "PASS"
+    },
+    {
+      "Script": "083_inserts.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 3.44,
+      "Status": "PASS"
+    }
+  ],
+  "Status": "PASS"
+}

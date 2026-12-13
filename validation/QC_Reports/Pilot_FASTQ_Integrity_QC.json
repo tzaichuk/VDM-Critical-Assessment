@@ -1,0 +1,60 @@
+{
+  "Status": "PASS",
+  "Total_read_pairs": 40000,
+  "Files_verified": 8,
+  "Runs": [
+    {
+      "Chemistry": "VDM",
+      "Specimen": "zf1",
+      "Run": "SRR32360557",
+      "Read_pairs": 10000,
+      "R1_length": 112,
+      "R2_length": 44,
+      "SHA256": {
+        "R1": "8d73d3f780317fc0d95e5f4e35c08faa6564ebc67ce416f97a90865d3034c0bf",
+        "R2": "25e54ceaf4aed3d455de4a40a39e43d14ee6cb3b32ac288e425c73140b5e6f19"
+      },
+      "Status": "PASS"
+    },
+    {
+      "Chemistry": "VDM",
+      "Specimen": "zf2",
+      "Run": "SRR32360587",
+      "Read_pairs": 10000,
+      "R1_length": 112,
+      "R2_length": 44,
+      "SHA256": {
+        "R1": "002e9fa829a571a2252d77b0ba6c912b75d1f7a87f11e5c023d7adc54cc6119c",
+        "R2": "8295dab54ef2999f53c1dec8f2e6efafcf028097f3d7ac519d2142901777d179"
+      },
+      "Status": "PASS"
+    },
+    {
+      "Chemistry": "xVDM",
+      "Specimen": "zf7",
+      "Run": "SRR39135636",
+      "Read_pairs": 10000,
+      "R1_length": 112,
+      "R2_length": 44,
+      "SHA256": {
+        "R1": "3301b1e7130f9f22f91ff91b4cfdcd245aabaa3fd8ac6b8df84679102402c87e",
+        "R2": "8029454ee1098576dc2cb4e95f09de3bf4626068545df1b936b280083d2a655e"
+      },
+      "Status": "PASS"
+    },
+    {
+      "Chemistry": "xVDM",
+      "Specimen": "zf8",
+      "Run": "SRR39135632",
+      "Read_pairs": 10000,
+      "R1_length": 112,
+      "R2_length": 44,
+      "SHA256": {
+        "R1": "efe9138c8319adc5f0b25ff400ce34a80c02bc0addc060316dcffe7e1380afd9",
+        "R2": "ea77eb5093aa7ed82a816356b3dbf5458ea6b21ab29df7ddf49be0e790e7939c"
+      },
+      "Status": "PASS"
+    }
+  ],
+  "Checksum_scope": "Source-to-local copy integrity; not full deposited FASTQ verification"
+}

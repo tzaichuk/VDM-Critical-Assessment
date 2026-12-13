@@ -1,0 +1,13 @@
+Chemistry,Specimen,Evidence,Homopolymer_positive_parents,Baseline,Flank,Either,Flank_only
+VDM,zf1,Exonic,1,0,0,0,0
+VDM,zf2,Exonic,1,0,1,1,1
+xVDM,zf7,Exonic,854,28,325,328,300
+xVDM,zf8,Exonic,783,18,301,302,284
+VDM,zf1,Protein_coding_exonic,1,0,0,0,0
+VDM,zf2,Protein_coding_exonic,1,0,1,1,1
+xVDM,zf7,Protein_coding_exonic,854,20,253,253,233
+xVDM,zf8,Protein_coding_exonic,783,12,228,229,217
+VDM,zf1,Any_annotated_junction,1,0,0,0,0
+VDM,zf2,Any_annotated_junction,1,0,0,0,0
+xVDM,zf7,Any_annotated_junction,854,4,25,25,21
+xVDM,zf8,Any_annotated_junction,783,2,25,25,23

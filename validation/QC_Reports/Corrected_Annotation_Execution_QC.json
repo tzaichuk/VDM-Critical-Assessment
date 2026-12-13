@@ -1,0 +1,8 @@
+{
+  "Script": "091_annotation.py",
+  "Script_SHA256": "15f45f132b8c26dcbdd18309a04e331fa5412ade3519a0a12ea700f1beaa9713",
+  "Return_code": 0,
+  "Elapsed_seconds": 42.69,
+  "GTF_SHA256": "002dee776058985d65ff6d472a3fce36df7e0aef6ae8bfe65d4ac833e55a82da",
+  "Status": "PASS"
+}

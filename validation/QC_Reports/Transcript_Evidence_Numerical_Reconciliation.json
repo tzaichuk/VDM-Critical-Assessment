@@ -1,0 +1,105 @@
+{
+  "Stage": "41b.4b.3e.1",
+  "Execution": [
+    {
+      "Script": "093_genes.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 2.57,
+      "Status": "PASS"
+    },
+    {
+      "Script": "095_depth.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 4.46,
+      "Status": "PASS"
+    },
+    {
+      "Script": "097_junctions.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 15.68,
+      "Status": "PASS"
+    }
+  ],
+  "Files_compared": 9,
+  "Files_passed": 9,
+  "Exact_content_matches": 9,
+  "Numerically_equivalent": 0,
+  "Results": [
+    {
+      "File": "Pilot_Gene_Biotype_Composition.csv",
+      "Original_content_SHA256": "12129316cc328dd21a0276a2a632ea8688cf904c6e232464b1d99353687ed896",
+      "Regenerated_content_SHA256": "12129316cc328dd21a0276a2a632ea8688cf904c6e232464b1d99353687ed896",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Gene_Read_Counts.csv",
+      "Original_content_SHA256": "fe334232c7e98903f588fe1c02f03817b951c2922660abada44b3bfff9a6ad2c",
+      "Regenerated_content_SHA256": "fe334232c7e98903f588fe1c02f03817b951c2922660abada44b3bfff9a6ad2c",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Gene_Abundance_Concentration.csv",
+      "Original_content_SHA256": "77d2049e709ec86324b2791827bf8f75b060ced036b5e5aaf2ae31128d929755",
+      "Regenerated_content_SHA256": "77d2049e709ec86324b2791827bf8f75b060ced036b5e5aaf2ae31128d929755",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Homopolymer_Transcript_Evidence.csv",
+      "Original_content_SHA256": "9e4e408d717cf3ef47b276c058724e5ae2f1615bd51f090947d61db4eea71fd9",
+      "Regenerated_content_SHA256": "9e4e408d717cf3ef47b276c058724e5ae2f1615bd51f090947d61db4eea71fd9",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Length_Stratified_Representation.csv",
+      "Original_content_SHA256": "53111a4734d8b7699d63cae85ac422501d221eec4cd54872d47a2ea55d04d383",
+      "Regenerated_content_SHA256": "53111a4734d8b7699d63cae85ac422501d221eec4cd54872d47a2ea55d04d383",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Matched_Depth_Replicates.csv.gz",
+      "Original_content_SHA256": "ec049cbfb408353d47aa4ef2beccb268b7cbc7bda61843ce2b7f4e0d5e663bfb",
+      "Regenerated_content_SHA256": "ec049cbfb408353d47aa4ef2beccb268b7cbc7bda61843ce2b7f4e0d5e663bfb",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Matched_Depth_Summary.csv",
+      "Original_content_SHA256": "54f80c770e37861bd9bd10757480ff3902ef921f12698ff98f7cda27060cae54",
+      "Regenerated_content_SHA256": "54f80c770e37861bd9bd10757480ff3902ef921f12698ff98f7cda27060cae54",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Annotated_Junction_Anchor_Evidence.csv.gz",
+      "Original_content_SHA256": "a8e676dc250d70f09760ee81bdbd210b79e11c9d0b0b79d6242efc4dee19cc96",
+      "Regenerated_content_SHA256": "a8e676dc250d70f09760ee81bdbd210b79e11c9d0b0b79d6242efc4dee19cc96",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Splice_Anchor_Sensitivity.csv",
+      "Original_content_SHA256": "6b1dcaf9ba97a4d5b4632b2f43e8b7ae69a9dbbc0c46a3c208de264e7c918748",
+      "Regenerated_content_SHA256": "6b1dcaf9ba97a4d5b4632b2f43e8b7ae69a9dbbc0c46a3c208de264e7c918748",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    }
+  ],
+  "Manifest_inventory": [
+    {
+      "File": "Pilot_Matched_Depth_Manifest.json",
+      "Original_exists": true,
+      "Regenerated_exists": true
+    },
+    {
+      "File": "Pilot_Splice_Anchor_Manifest.json",
+      "Original_exists": true,
+      "Regenerated_exists": true
+    }
+  ],
+  "Status": "PASS"
+}

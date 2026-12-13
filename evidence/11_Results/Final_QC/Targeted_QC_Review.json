@@ -1,0 +1,55 @@
+{
+  "Annotation_classification_review": [
+    {
+      "Dataset": "Baseline",
+      "Affected_records": 205,
+      "Distinct_contigs": 80,
+      "Nonzero_exonic_overlap": 0,
+      "Nonzero_genic_overlap": 0,
+      "Assigned_genes": 0,
+      "Annotated_junctions": 0,
+      "Q30_stringent_records": 121,
+      "Category_only_correction_supported": true
+    },
+    {
+      "Dataset": "Flanks",
+      "Affected_records": 22,
+      "Distinct_contigs": 19,
+      "Nonzero_exonic_overlap": 0,
+      "Nonzero_genic_overlap": 0,
+      "Assigned_genes": 0,
+      "Annotated_junctions": 0,
+      "Q30_stringent_records": 6,
+      "Category_only_correction_supported": true
+    }
+  ],
+  "NM_discrepancy_sensitivity": [
+    {
+      "Threshold": "Diagnostic",
+      "Discrepant_loci": 3,
+      "Valid_hypothetical_metrics": 3,
+      "Changed_classifications": 0
+    },
+    {
+      "Threshold": "Intermediate",
+      "Discrepant_loci": 3,
+      "Valid_hypothetical_metrics": 3,
+      "Changed_classifications": 0
+    },
+    {
+      "Threshold": "Stringent",
+      "Discrepant_loci": 3,
+      "Valid_hypothetical_metrics": 3,
+      "Changed_classifications": 0
+    },
+    {
+      "Threshold": "High_confidence",
+      "Discrepant_loci": 3,
+      "Valid_hypothetical_metrics": 3,
+      "Changed_classifications": 0
+    }
+  ],
+  "Original_SAM_records_retrieved": 47,
+  "Original_analytical_files_modified": false,
+  "NM_sensitivity_is_hypothetical": true
+}

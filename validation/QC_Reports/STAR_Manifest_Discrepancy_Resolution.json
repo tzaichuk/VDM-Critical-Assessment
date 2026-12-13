@@ -1,0 +1,21 @@
+{
+  "Stage": "41b.4b.3g.3",
+  "Original_review_report": "Architecture_Manifest_Reconciliation.json",
+  "STAR_numerical_evidence": "STAR_Alignment_Numerical_Reconciliation.json",
+  "Manifest_differences": 12,
+  "Difference_categories": {
+    "Execution_paths": 6,
+    "Execution_duration": 2,
+    "SAM_file_sizes": 2,
+    "Execution_log_sizes": 2
+  },
+  "Non_path_STAR_parameters_identical": true,
+  "SAM_record_multisets_identical": true,
+  "SAM_records_compared": 145773,
+  "Splice_junction_tables_identical": true,
+  "STAR_summary_fields_matched": 56,
+  "SAM_comparison_scope": "Headers and record ordering excluded",
+  "Execution_log_limitation": "Exact byte-level log differences not reconciled",
+  "Resolution": "No unresolved analytical discrepancies",
+  "Status": "PASS"
+}

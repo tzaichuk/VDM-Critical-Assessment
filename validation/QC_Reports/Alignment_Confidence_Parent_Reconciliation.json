@@ -1,0 +1,78 @@
+{
+  "Stage": "41b.4b.3d.3",
+  "Execution": [
+    {
+      "Script": "087_confidence.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 22.49,
+      "Status": "PASS"
+    },
+    {
+      "Script": "089_parent.py",
+      "Return_code": 0,
+      "Elapsed_seconds": 2.67,
+      "Status": "PASS"
+    }
+  ],
+  "Files_compared": 8,
+  "Files_passed": 8,
+  "Results": [
+    {
+      "File": "Baseline_Alignment_Locus_Metrics.csv.gz",
+      "Original_content_SHA256": "9ed20bcdd5f43b89639c7a7f1deeac358b9defa48531b25f7fec2d07431a5d49",
+      "Regenerated_content_SHA256": "9ed20bcdd5f43b89639c7a7f1deeac358b9defa48531b25f7fec2d07431a5d49",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Baseline_Sequence_Alignment_Metrics.csv.gz",
+      "Original_content_SHA256": "b5ddde9ea39568ef5b721cd6111afde3706615a8e8b75842e56e28d98d57a4e7",
+      "Regenerated_content_SHA256": "b5ddde9ea39568ef5b721cd6111afde3706615a8e8b75842e56e28d98d57a4e7",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Baseline_Alignment_Confidence_Summary.csv",
+      "Original_content_SHA256": "216f4e10b0381fd7bac9ca574daad7874f70aae04cffb428a3535be9c88406e7",
+      "Regenerated_content_SHA256": "216f4e10b0381fd7bac9ca574daad7874f70aae04cffb428a3535be9c88406e7",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Flanks_Alignment_Locus_Metrics.csv.gz",
+      "Original_content_SHA256": "2d7d400281bfb377f4ceb5215bba151c94035347d7c5a67d8f72e793aa66b355",
+      "Regenerated_content_SHA256": "2d7d400281bfb377f4ceb5215bba151c94035347d7c5a67d8f72e793aa66b355",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Flanks_Sequence_Alignment_Metrics.csv.gz",
+      "Original_content_SHA256": "8993bf740e485b353af923dadcb6129020458a121a2b364ffafad7277b45e730",
+      "Regenerated_content_SHA256": "8993bf740e485b353af923dadcb6129020458a121a2b364ffafad7277b45e730",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Flanks_Alignment_Confidence_Summary.csv",
+      "Original_content_SHA256": "adcfefacd961c1384d1f0cc86fc5524d81cdd6c79eaaaafe3b3579e7512ea079",
+      "Regenerated_content_SHA256": "adcfefacd961c1384d1f0cc86fc5524d81cdd6c79eaaaafe3b3579e7512ea079",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Homopolymer_Parent_Alignment.csv.gz",
+      "Original_content_SHA256": "99e8f57fecf5f3c1e7d2fc6d0ef2de45ff69eefbf573382698f2effb63c6fbf4",
+      "Regenerated_content_SHA256": "99e8f57fecf5f3c1e7d2fc6d0ef2de45ff69eefbf573382698f2effb63c6fbf4",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Homopolymer_Parent_Summary.csv",
+      "Original_content_SHA256": "5a226a49b3238a05b0f474131b304dba687606221ab891b6bf72064681b45ba1",
+      "Regenerated_content_SHA256": "5a226a49b3238a05b0f474131b304dba687606221ab891b6bf72064681b45ba1",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    }
+  ],
+  "Status": "PASS"
+}

@@ -1,0 +1,5 @@
+Chemistry,Specimen,Stringent_unique_sequences,Distinct_parents,Predominantly_exonic_parents,Protein_coding_exonic_parents,Annotated_splice_junction_parents,Distinct_assigned_genes
+VDM,zf1,3260,3260,2184,1282,311,936
+VDM,zf2,2865,2865,1947,1151,267,815
+xVDM,zf7,4832,4832,3379,2733,770,1449
+xVDM,zf8,5016,5016,3635,2963,827,1453

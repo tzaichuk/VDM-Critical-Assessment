@@ -1,0 +1,8 @@
+{
+  "Stage": "41b.4b.3d.1",
+  "Script": "085_align.py",
+  "STAR_version": "2.7.11b",
+  "Return_code": 0,
+  "Elapsed_minutes": 1.23,
+  "Status": "PASS"
+}

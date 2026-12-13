@@ -1,0 +1,78 @@
+{
+  "Stage": "41b.4b.3c.2",
+  "Files_checked": 10,
+  "Files_passed": 10,
+  "Results": [
+    {
+      "File": "Pilot_PolyA_Read_Level.csv.gz",
+      "Original_content_SHA256": "c7d949e3bc58e477dda172663cf54f7805b1c4b19544f3aa840b7183c02c891b",
+      "Regenerated_content_SHA256": "c7d949e3bc58e477dda172663cf54f7805b1c4b19544f3aa840b7183c02c891b",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_PolyA_Summary.csv",
+      "Original_content_SHA256": "e8232e3bd437c761b1598a645f74001c4366de3aa44cd5f3804df647bd445cda",
+      "Regenerated_content_SHA256": "e8232e3bd437c761b1598a645f74001c4366de3aa44cd5f3804df647bd445cda",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_PolyA_UMI_Association.csv",
+      "Original_content_SHA256": "b9dc97490bcb58d4f416e6306887fc06bc366c8f4e8bbb36fcdf68f4ec2beb8c",
+      "Regenerated_content_SHA256": "b9dc97490bcb58d4f416e6306887fc06bc366c8f4e8bbb36fcdf68f4ec2beb8c",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Homopolymer_Filter_Sensitivity.csv.gz",
+      "Original_content_SHA256": "680a78b58a1f434988f10481112900ea834398307b7080b05169d3ae747289fc",
+      "Regenerated_content_SHA256": "680a78b58a1f434988f10481112900ea834398307b7080b05169d3ae747289fc",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Homopolymer_Filter_Summary.csv",
+      "Original_content_SHA256": "848192aec7f65301b7aad3b14d200d713da76848c24eaa724684ee2654125fd4",
+      "Regenerated_content_SHA256": "848192aec7f65301b7aad3b14d200d713da76848c24eaa724684ee2654125fd4",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Baseline_Inserts.fa",
+      "Original_content_SHA256": "a4e7249abb5309cccdf5e937503cccfbb318b022f13043dcd0d77a44be924950",
+      "Regenerated_content_SHA256": "a4e7249abb5309cccdf5e937503cccfbb318b022f13043dcd0d77a44be924950",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Homopolymer_Free_Flanks.fa",
+      "Original_content_SHA256": "a858182dfbca3ebffbaa9c547fe5dc743389863e75d3195b799e4151740b6e27",
+      "Regenerated_content_SHA256": "a858182dfbca3ebffbaa9c547fe5dc743389863e75d3195b799e4151740b6e27",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Baseline_Metadata.csv.gz",
+      "Original_content_SHA256": "59cf960d60ec1ec4f23cafcd2eea4b7ac99b5380551b5996cae75bbbfb370773",
+      "Regenerated_content_SHA256": "59cf960d60ec1ec4f23cafcd2eea4b7ac99b5380551b5996cae75bbbfb370773",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Flank_Metadata.csv.gz",
+      "Original_content_SHA256": "fe147cb6f4152f3b45e1b628b34ab76f3dd48ba7605d8a6670f2e530076f6031",
+      "Regenerated_content_SHA256": "fe147cb6f4152f3b45e1b628b34ab76f3dd48ba7605d8a6670f2e530076f6031",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    },
+    {
+      "File": "Pilot_Alignment_Input_Summary.csv",
+      "Original_content_SHA256": "4aebfc66004f64156dd798e67153685a7c0a9371b5a9426c5e11b9bb77347cef",
+      "Regenerated_content_SHA256": "4aebfc66004f64156dd798e67153685a7c0a9371b5a9426c5e11b9bb77347cef",
+      "Status": "PASS",
+      "Comparison": "Exact content match"
+    }
+  ],
+  "Status": "PASS"
+}

@@ -1,0 +1,56 @@
+{
+  "Stage": "41b.4b.3d.2",
+  "Comparisons": 6,
+  "Passed": 6,
+  "Results": [
+    {
+      "Dataset": "Baseline",
+      "Comparison": "SAM alignment records",
+      "Original_records": 119121,
+      "Regenerated_records": 119121,
+      "Missing_records": 0,
+      "Additional_records": 0,
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Baseline",
+      "Comparison": "STAR splice-junction table",
+      "Original_SHA256": "c15559893d69623852ddaa58da5523eabcbf0be77a5e9d3df0ab5f644ecba61f",
+      "Regenerated_SHA256": "c15559893d69623852ddaa58da5523eabcbf0be77a5e9d3df0ab5f644ecba61f",
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Baseline",
+      "Comparison": "STAR final summary",
+      "Fields_compared": 28,
+      "Differences": {},
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Flanks",
+      "Comparison": "SAM alignment records",
+      "Original_records": 26652,
+      "Regenerated_records": 26652,
+      "Missing_records": 0,
+      "Additional_records": 0,
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Flanks",
+      "Comparison": "STAR splice-junction table",
+      "Original_SHA256": "7ee741cd9ad0d84c0f3d3485b5835f62bd42775e00854db764ef5cf2b9311652",
+      "Regenerated_SHA256": "7ee741cd9ad0d84c0f3d3485b5835f62bd42775e00854db764ef5cf2b9311652",
+      "Status": "PASS"
+    },
+    {
+      "Dataset": "Flanks",
+      "Comparison": "STAR final summary",
+      "Fields_compared": 28,
+      "Differences": {},
+      "Status": "PASS"
+    }
+  ],
+  "SAM_comparison": "Exact record multiset comparison; headers and record ordering excluded",
+  "Elapsed_seconds": 3.09,
+  "Status": "PASS"
+}

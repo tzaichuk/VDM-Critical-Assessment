@@ -1,0 +1,5 @@
+Dataset,Table,Rows_compared,Columns_compared,Unannotated_contig_records,Status
+Baseline,Genomic_annotation,23438,27,205.0,PASS
+Flanks,Genomic_annotation,2252,27,22.0,PASS
+Baseline,Specimen_summary,4,8,,PASS
+Flanks,Specimen_summary,4,8,,PASS

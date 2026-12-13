@@ -1,0 +1,15 @@
+Dataset,Annotation_category,Original_count,Corrected_count,Difference
+Baseline,Predominantly_exonic,15247,15247,0
+Baseline,Predominantly_intronic,3905,3905,0
+Baseline,Intergenic,3695,3490,-205
+Baseline,Partial_exonic,317,317,0
+Baseline,Ambiguous_exonic,214,214,0
+Baseline,Partial_genic,60,60,0
+Baseline,Unannotated_contig,0,205,205
+Flanks,Predominantly_exonic,992,992,0
+Flanks,Predominantly_intronic,659,659,0
+Flanks,Intergenic,520,498,-22
+Flanks,Partial_genic,32,32,0
+Flanks,Partial_exonic,32,32,0
+Flanks,Ambiguous_exonic,17,17,0
+Flanks,Unannotated_contig,0,22,22

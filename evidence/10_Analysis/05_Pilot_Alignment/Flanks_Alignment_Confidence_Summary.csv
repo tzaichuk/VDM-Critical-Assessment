@@ -1,0 +1,9 @@
+Chemistry,Specimen,Subset,Sequence_records,Submitted,Mapped,Unique,Multiple,Pass_Diagnostic,Unique_Diagnostic,Pass_Intermediate,Unique_Intermediate,Pass_Stringent,Unique_Stringent,Pass_High_confidence,Unique_High_confidence
+VDM,zf1,All_reads,14,10,8,3,5,8,3,2,1,1,1,1,1
+VDM,zf1,Both_Q30,1,1,1,1,0,1,1,1,1,1,1,1,1
+VDM,zf2,All_reads,6,4,4,1,3,4,1,1,1,1,1,0,0
+VDM,zf2,Both_Q30,2,2,2,1,1,2,1,1,1,1,1,0,0
+xVDM,zf7,All_reads,3464,3012,2682,1173,1509,2682,1173,1088,725,853,621,526,430
+xVDM,zf7,Both_Q30,1399,1247,1165,662,503,1165,662,794,566,693,518,458,377
+xVDM,zf8,All_reads,3007,2632,2365,1075,1290,2365,1075,945,678,766,589,493,397
+xVDM,zf8,Both_Q30,1243,1122,1058,653,405,1058,653,721,546,643,500,443,354
