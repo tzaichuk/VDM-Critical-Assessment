@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this assessment, please cite it using the following metadata."
+title: "Volumetric DNA microscopy: biochemical constraints, computational identifiability, and limits of biological interpretation"
+authors:
+  - family-names: Zaichuk
+    given-names: Tetiana
+version: 1.0.0
+

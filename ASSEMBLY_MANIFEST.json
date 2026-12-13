@@ -1,0 +1,550 @@
+{
+  "scope": "1.0.0 private upload package; excludes manifest itself",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 55,
+      "sha256": "222d9d704f4c6f8b13b272a302d49e1fb6778dc964793be9dacf650c74535d3c"
+    },
+    {
+      "path": "ASSEMBLY_STATUS.md",
+      "bytes": 314,
+      "sha256": "20920ffce0cd8e86629bc82e92f5a565fc0cf9101f44348ad4d269d1c4eaea84"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 311,
+      "sha256": "e515396fe4aab0fde47ffbc3b7b22f61573da539cf3e7ab7c8007ed2ed3ba640"
+    },
+    {
+      "path": "DATA_DICTIONARY.md",
+      "bytes": 20638,
+      "sha256": "97bb9166e45ae566b9bde0eda847de6bf5e7016fee0610b79d42941224e8196f"
+    },
+    {
+      "path": "FIGURE_CAPTIONS.md",
+      "bytes": 3095,
+      "sha256": "0538920ac69c17e7b5a64e8b02f57bb56ec75fc95eacd48c6550e4d181e90237"
+    },
+    {
+      "path": "LICENSE-MIT.txt",
+      "bytes": 1072,
+      "sha256": "4ae90f8ff66f17a506f89c9faa49be8951323ce44701eca6e55e0b60945ff19d"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 884,
+      "sha256": "1b07d0e6f8a51bf1558242f2e5ad280dbd3cf60def321043175910a91b513fab"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "bytes": 3181,
+      "sha256": "0a1b9cfa5c00b63736417d006a11aa6cf60297ba27e4b27a3aaa37adf2fd1145"
+    },
+    {
+      "path": "METHODS.md",
+      "bytes": 4974,
+      "sha256": "ad4353dec3e99e18efa03e16042f2e41b5c4dc2ac27644a9ad290be7dfd42a12"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3460,
+      "sha256": "308c92264f1ac25d81f7089383fa1644f268e556fa610d8292746ad81bbed7bb"
+    },
+    {
+      "path": "REFERENCES.md",
+      "bytes": 2253,
+      "sha256": "b703cbdfefaf81917d086223fd100ffdfa5bab707b426551b3696631c7531b81"
+    },
+    {
+      "path": "RELEASE_AUDIT.md",
+      "bytes": 2276,
+      "sha256": "a601114c0e58ebaf14cac0806d27a2b8731d48fc0cfb420308d30f57e76efdb1"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "bytes": 2434,
+      "sha256": "b5cdb4714b271c9fa0dd645529bc0758f34591adb8a6b5795db020a312bbb5a8"
+    },
+    {
+      "path": "VALIDATION_PATCH.md",
+      "bytes": 326,
+      "sha256": "133c0fda03f88a4a0db9581dd341559f523f06eff3d7ca13c41ad3b5b9ca65a4"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 265,
+      "sha256": "8a4ec94139bfe507510eb3830ef508e45e82b4b9991424269fa9cf7a0931312d"
+    },
+    {
+      "path": "docs/VDM_Bioinformatics_Glossary.pdf",
+      "bytes": 78786,
+      "sha256": "bd502f04d893ce8157bc51d9876c9f40a8bb6ff42a62c9bc93a88ecd49aab7ca"
+    },
+    {
+      "path": "docs/VDM_Critical_Assessment_Review.pdf",
+      "bytes": 1242859,
+      "sha256": "45e135c98ea0df06e201dbe0d36be94f85086f2b4b43ac2f045f7d696888c3c7"
+    },
+    {
+      "path": "evidence/08_Sequencing_Metadata/Pilot_Run_Identifiers.csv",
+      "bytes": 247,
+      "sha256": "38ad8d20efe54b93fedff9a02cfc573214468a5fd21fddc8a8466e3696bd3867"
+    },
+    {
+      "path": "evidence/10_Analysis/04_Raw_Read_Composition/Pilot_FASTQ_Quality_Summary.csv",
+      "bytes": 691,
+      "sha256": "fcf1f599582c6851e4e6727ede4465088eb108e2434d2942a4f1d5419b70a918"
+    },
+    {
+      "path": "evidence/10_Analysis/04_Raw_Read_Composition/Pilot_Homopolymer_Filter_Summary.csv",
+      "bytes": 3538,
+      "sha256": "848192aec7f65301b7aad3b14d200d713da76848c24eaa724684ee2654125fd4"
+    },
+    {
+      "path": "evidence/10_Analysis/04_Raw_Read_Composition/Pilot_PolyA_Summary.csv",
+      "bytes": 1236,
+      "sha256": "e8232e3bd437c761b1598a645f74001c4366de3aa44cd5f3804df647bd445cda"
+    },
+    {
+      "path": "evidence/10_Analysis/04_Raw_Read_Composition/Pilot_Sequence_Composition.csv",
+      "bytes": 1240,
+      "sha256": "b99945f62973b52576881844bfe751b5c815bbd1c03f9ab21669474cc7b8f854"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Alignment_Confidence_Thresholds.json",
+      "bytes": 203,
+      "sha256": "6effc14205b2f32858c80e4afa2c1f89002e47d6b1af35b19f55dc56c9093cd2"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Baseline_Alignment_Confidence_Summary.csv",
+      "bytes": 892,
+      "sha256": "216f4e10b0381fd7bac9ca574daad7874f70aae04cffb428a3535be9c88406e7"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Baseline_Genomic_Annotation_Summary.csv",
+      "bytes": 328,
+      "sha256": "0a3905d003a8790275bcda611129cfffc74ab8a45c6f4bd086388c157208bdc0"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Flanks_Alignment_Confidence_Summary.csv",
+      "bytes": 705,
+      "sha256": "adcfefacd961c1384d1f0cc86fc5524d81cdd6c79eaaaafe3b3579e7512ea079"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Flanks_Genomic_Annotation_Summary.csv",
+      "bytes": 284,
+      "sha256": "239389d631a3c142c87e08f4ecdfc2457e12ec9e85ab64c6bf999eeca6c9261a"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Alignment_Input_Summary.csv",
+      "bytes": 551,
+      "sha256": "4aebfc66004f64156dd798e67153685a7c0a9371b5a9426c5e11b9bb77347cef"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Gene_Abundance_Concentration.csv",
+      "bytes": 813,
+      "sha256": "77d2049e709ec86324b2791827bf8f75b060ced036b5e5aaf2ae31128d929755"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Gene_Biotype_Composition.csv",
+      "bytes": 2420,
+      "sha256": "12129316cc328dd21a0276a2a632ea8688cf904c6e232464b1d99353687ed896"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Homopolymer_Parent_Summary.csv",
+      "bytes": 4681,
+      "sha256": "5a226a49b3238a05b0f474131b304dba687606221ab891b6bf72064681b45ba1"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Homopolymer_Transcript_Evidence.csv",
+      "bytes": 566,
+      "sha256": "9e4e408d717cf3ef47b276c058724e5ae2f1615bd51f090947d61db4eea71fd9"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Length_Stratified_Representation.csv",
+      "bytes": 1480,
+      "sha256": "53111a4734d8b7699d63cae85ac422501d221eec4cd54872d47a2ea55d04d383"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Matched_Depth_Summary.csv",
+      "bytes": 5778,
+      "sha256": "54f80c770e37861bd9bd10757480ff3902ef921f12698ff98f7cda27060cae54"
+    },
+    {
+      "path": "evidence/10_Analysis/05_Pilot_Alignment/Pilot_Splice_Anchor_Sensitivity.csv",
+      "bytes": 1155,
+      "sha256": "6b1dcaf9ba97a4d5b4632b2f43e8b7ae69a9dbbc0c46a3c208de264e7c918748"
+    },
+    {
+      "path": "evidence/10_Analysis/06_Integrated_Evidence/Integrated_Pilot_Comparison.csv",
+      "bytes": 1675,
+      "sha256": "ed9fe4756f7f09c4fd3eab6a4cb6039ec71fd6e6abd26680abc40feee423aca7"
+    },
+    {
+      "path": "evidence/10_Analysis/06_Integrated_Evidence/Integrated_Pilot_Pooled_Evidence.csv",
+      "bytes": 1659,
+      "sha256": "0f87cc291ba1a62585dc07439774fac2436809598ff7d2b1ba8eedc5ab5a6bb9"
+    },
+    {
+      "path": "evidence/10_Analysis/06_Integrated_Evidence/Integrated_Pilot_Specimen_Evidence.csv",
+      "bytes": 2677,
+      "sha256": "27ba109f0974189c150594c74950d4b2808c29f344174833dd83e19f978cc0be"
+    },
+    {
+      "path": "evidence/10_Analysis/06_Integrated_Evidence/Published_Pipeline_Source_Manifest.json",
+      "bytes": 3696,
+      "sha256": "4a2b555562868a937bb9b091d7c4c0039a5bc0c355b30085714f6fd32191439d"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Annotation_Runtime_Validation/Annotation_Runtime_Comparison.csv",
+      "bytes": 241,
+      "sha256": "c543c174bf372096f59627779b249a3842512262dc2814bcb6b82c92909266b3"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Annotation_Runtime_Validation/Annotation_Runtime_Validation.json",
+      "bytes": 1526,
+      "sha256": "9850c9555e74a1f44a3bad72799eb1148a9f4fc099f79adb92265253c74197e9"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Baseline_NM_Threshold_Sensitivity.csv",
+      "bytes": 1244,
+      "sha256": "25f4ac74de64aa54b5433761ec601392859a9730909e1de0fb74cc55ed80558c"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Corrected_Annotation/Annotation_Category_Correction.csv",
+      "bytes": 565,
+      "sha256": "be5f6828298ccafa9b5068502bcf91cea1347a3ad6e9ee6c8ce297b60861ab56"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Corrected_Annotation/Annotation_Summary_Reconciliation.csv",
+      "bytes": 102,
+      "sha256": "cf01f7b0e0198a09d0ad4130587dd866203a0336c08689c9e76e3511fab66607"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Corrected_Annotation/Q30_Stringent_Category_Comparison.csv",
+      "bytes": 3737,
+      "sha256": "e3770b9701c3f5b2ee2fe2be61bd2982e35c4ded6bbb749ff1e69459144fc4c5"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Final_Computational_QC.csv",
+      "bytes": 2663,
+      "sha256": "c02cd76e7888610eb7bdbeee4b9d5af796ae150ce4de6cbfba0af7f3df793d71"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Integrated_Evidence_Recalculation.csv",
+      "bytes": 3162,
+      "sha256": "7232049a1855e2cd750af70df07b44990fe9498ff5255d3e9ba5fb31892dfd91"
+    },
+    {
+      "path": "evidence/11_Results/Final_QC/Targeted_QC_Review.json",
+      "bytes": 1438,
+      "sha256": "e9b3663ee21b850985c74dbbd18b8246d979bae6aa49801850bbcd21b34492bc"
+    },
+    {
+      "path": "route_a/09_Evidence_Matrices/VDM_Molecular_Attrition.csv",
+      "bytes": 2691,
+      "sha256": "2750d65d0a2004f4690400bb519cf143f18ed0d8ccfb4379e5c1cb7365081f0f"
+    },
+    {
+      "path": "route_a/09_Evidence_Matrices/xVDM_Matched_Depth_Comparison.csv",
+      "bytes": 2482,
+      "sha256": "4630386c0f0f5a0da61eadc34eb38dadafe9d62dab2a5300221758e16660096f"
+    },
+    {
+      "path": "route_a/09_Evidence_Matrices/xVDM_Read_Support_Comparison.csv",
+      "bytes": 414,
+      "sha256": "3b73334a02fccf98c5c9073ea85245919e936f502e29b93761abbef18f6f658f"
+    },
+    {
+      "path": "route_a/10_Analysis/05_Pilot_Alignment/Pilot_Matched_Depth_Summary.csv",
+      "bytes": 5778,
+      "sha256": "54f80c770e37861bd9bd10757480ff3902ef921f12698ff98f7cda27060cae54"
+    },
+    {
+      "path": "route_a/10_Analysis/05_Pilot_Alignment/Pilot_Splice_Anchor_Sensitivity.csv",
+      "bytes": 1155,
+      "sha256": "6b1dcaf9ba97a4d5b4632b2f43e8b7ae69a9dbbc0c46a3c208de264e7c918748"
+    },
+    {
+      "path": "route_a/10_Analysis/06_Integrated_Evidence/Integrated_Pilot_Pooled_Evidence.csv",
+      "bytes": 1659,
+      "sha256": "0f87cc291ba1a62585dc07439774fac2436809598ff7d2b1ba8eedc5ab5a6bb9"
+    },
+    {
+      "path": "route_a/10_Analysis/06_Integrated_Evidence/Integrated_Pilot_Specimen_Evidence.csv",
+      "bytes": 2677,
+      "sha256": "27ba109f0974189c150594c74950d4b2808c29f344174833dd83e19f978cc0be"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_01_VDM_Molecular_Representation.png",
+      "bytes": 111965,
+      "sha256": "66741cc6ef43b07b800c71ff7d3bc0e87b93ff43f52d91f3597b88d7a4be701f"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_01_VDM_Molecular_Representation.svg",
+      "bytes": 12259,
+      "sha256": "eca7c37b1d431568285c3e6315e4d2911ef25b5832ef89017f8f36f6ead5e827"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_02_Published_Matched_Depth.png",
+      "bytes": 210128,
+      "sha256": "02d1e1e94291eec0ae25d45a2c6430ab555a082dfd5ad67151c280cbd1a57f50"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_02_Published_Matched_Depth.svg",
+      "bytes": 19438,
+      "sha256": "cac4a9053e69cf55bbc864feea3622180964988f8b481e03f5be3ca9c2a0c613"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_03_Pilot_Sequence_Representation.png",
+      "bytes": 146983,
+      "sha256": "dd1637ca0df1ae37f3b79e727061c4697c4466cf203d358306322c748ce98443"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_03_Pilot_Sequence_Representation.svg",
+      "bytes": 17586,
+      "sha256": "7acc67ba9ebcb485ea56e9f968185a594fdbab90f44dd32c615709f992082077"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_04_Homopolymer_Evidence.png",
+      "bytes": 181417,
+      "sha256": "cc34938bda23b83d3af99c385786e5535203d92f2232a6db3b2074a486d94ceb"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_04_Homopolymer_Evidence.svg",
+      "bytes": 15414,
+      "sha256": "54f3b7efa0fe0a698f17871958069e5797d588304bab4f16074028c3fe23c9e6"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_05_Matched_Depth_Gene_Richness.png",
+      "bytes": 125719,
+      "sha256": "437f631656b6c97366483f8d570f80e10763e2569bffa940aadfb9a509939470"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_05_Matched_Depth_Gene_Richness.svg",
+      "bytes": 17069,
+      "sha256": "9c24132422c094b7e4ff83baaa47dc7d750d4b11c8ebbc10b9dc73c9bdf1841a"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_06_Splice_Anchor_Sensitivity.png",
+      "bytes": 262325,
+      "sha256": "00698c39bcaf8b99e9c889367ac678ae03baef24db31644b433c378e36f01b4b"
+    },
+    {
+      "path": "route_a/11_Results/Final_Figures/Figure_06_Splice_Anchor_Sensitivity.svg",
+      "bytes": 22473,
+      "sha256": "8b889293f30c5856d37e283346376703a20fc7a2f6ce7acb6bb6f51e63a9edf4"
+    },
+    {
+      "path": "route_a/README.md",
+      "bytes": 681,
+      "sha256": "a9a99937fadad178fb454cb72ffa64ce7447ed732395ea7c346a0bc7a090e414"
+    },
+    {
+      "path": "route_a/requirements.txt",
+      "bytes": 46,
+      "sha256": "0bf7466ec8d0bc18d2ecc5db4bae9e132590df827eba743092e88474b4800849"
+    },
+    {
+      "path": "route_a/scripts/generate_figures.py",
+      "bytes": 13921,
+      "sha256": "7046402abda6cd16a91258d78242b569bf3da57ca018ee515e965c97c7588f60"
+    },
+    {
+      "path": "route_a/validation.json",
+      "bytes": 255,
+      "sha256": "a2230f30dc0d06e8729246c0d96d28057a2d530e1624b14e7344746b95c993bf"
+    },
+    {
+      "path": "route_b/README.md",
+      "bytes": 1416,
+      "sha256": "d32aacc476190dbbb9d796bd466cf893fbcbb99100227639c7bac31dd261a684"
+    },
+    {
+      "path": "route_b/requirements.txt",
+      "bytes": 91,
+      "sha256": "f6501e95fad4bfe3899a3538c729de22f2732e5dc972e32b2ef4925b417663f0"
+    },
+    {
+      "path": "route_b/scripts/046_metadata.py",
+      "bytes": 2520,
+      "sha256": "6dd161d2a8c684be64687690ecb2b60efd4f4fac341cf929adce882a0c3db40e"
+    },
+    {
+      "path": "route_b/scripts/048_fastq.py",
+      "bytes": 6525,
+      "sha256": "74d41accb672fac06b345ec66e1eaa692a5631934480ca7929eaf2f760b5a228"
+    },
+    {
+      "path": "route_b/scripts/050_architecture.py",
+      "bytes": 8938,
+      "sha256": "29c3dc4d97abd3656c6264f663742baeaf6d696b876646e6429e276a5c4d6a99"
+    },
+    {
+      "path": "route_b/scripts/052_polya.py",
+      "bytes": 7261,
+      "sha256": "c2e4088b6888fa67843b7a811d46be8ade58aa762cfc1e2d1f1dcfb48e93dcf5"
+    },
+    {
+      "path": "route_b/scripts/058_homopolymer.py",
+      "bytes": 6665,
+      "sha256": "314bfb16f519b9679fecc1272acb264a32f83fea6408e8878b2939462e1a7b18"
+    },
+    {
+      "path": "route_b/scripts/070_reference.py",
+      "bytes": 3943,
+      "sha256": "cb836b240d40f34bc2b80960a43561d861191b10a9b60d410651513ad9361015"
+    },
+    {
+      "path": "route_b/scripts/072_compatibility.py",
+      "bytes": 5377,
+      "sha256": "b0439c51dd3c787091cae3d783a73477b71122592376fb8ac2bfacbb7fb5895c"
+    },
+    {
+      "path": "route_b/scripts/074_index.py",
+      "bytes": 3727,
+      "sha256": "947bc6cdb0802789de1414d10ebfe285c63ddd71bd0e9d17ce7e5ca7d54604f1"
+    },
+    {
+      "path": "route_b/scripts/083_inserts.py",
+      "bytes": 7083,
+      "sha256": "03ec6ca769d275599a1126418132dac1aa12f143b94f7418297e4e0c88e915d5"
+    },
+    {
+      "path": "route_b/scripts/085_align.py",
+      "bytes": 4896,
+      "sha256": "bf1ce237a46109fcb3b734d9ffada10cf8c9c5152b6311f3303fcd47f1a71cdf"
+    },
+    {
+      "path": "route_b/scripts/087_confidence.py",
+      "bytes": 9836,
+      "sha256": "2875e25c5cae5f25551536efdc9c7e68cc1015cf6653906aea6676adf25af42a"
+    },
+    {
+      "path": "route_b/scripts/089_parent.py",
+      "bytes": 6437,
+      "sha256": "07b8b13268bf762582483ab52018dd1a5a65fcceabb65e3d143fef355fb2c49d"
+    },
+    {
+      "path": "route_b/scripts/091_annotation.py",
+      "bytes": 11779,
+      "sha256": "15f45f132b8c26dcbdd18309a04e331fa5412ade3519a0a12ea700f1beaa9713"
+    },
+    {
+      "path": "route_b/scripts/093_genes.py",
+      "bytes": 8158,
+      "sha256": "a7cdce62a89d385a536f164c54c625e3d89e484ee3f2eca6d710d348f8660e84"
+    },
+    {
+      "path": "route_b/scripts/095_depth.py",
+      "bytes": 5010,
+      "sha256": "c016d67d95cc20c0fd12c27e9081a82a71d024b87b5f453d62bed4add4f0ce16"
+    },
+    {
+      "path": "route_b/scripts/097_junctions.py",
+      "bytes": 6719,
+      "sha256": "56c9f9a95c3711de81a0496cbd2db68a6deeb2b13f76d756755e43e6fa6bbec8"
+    },
+    {
+      "path": "route_b/scripts/102_integrate.py",
+      "bytes": 8743,
+      "sha256": "3a2b6d99ae85d5cce77fd0179f1b8214987f2599c7e576afe6d44e0ea082455c"
+    },
+    {
+      "path": "route_b/scripts/input_checks.py",
+      "bytes": 1277,
+      "sha256": "b6ce308d96010b09d8b92e752008abd6c9428a88672c88d756a1431fc336a838"
+    },
+    {
+      "path": "route_b/source_manifest.json",
+      "bytes": 4064,
+      "sha256": "7e771c6de7f0dafd186d44c3b86aecb5fe61dd7de618e5ad0082dc78e47893c0"
+    },
+    {
+      "path": "validation/Consolidated_Validation_QC.json",
+      "bytes": 4401,
+      "sha256": "6bf3a213834e1ae3a32b1fa4efeeeb81f865bf4a317c738947c639ecfb53d0e9"
+    },
+    {
+      "path": "validation/QC_Reports/Alignment_Confidence_Execution_QC.json",
+      "bytes": 320,
+      "sha256": "5730cc1548e0d446f7a2247c861aa500c040d0260153ecbaaa714bbb7182dd25"
+    },
+    {
+      "path": "validation/QC_Reports/Alignment_Confidence_Parent_Reconciliation.json",
+      "bytes": 3116,
+      "sha256": "be3108e04f14d6b847248d5d65dfc23e228da9ea6814b2ebd71e372e68a74fcb"
+    },
+    {
+      "path": "validation/QC_Reports/Corrected_Annotation_Execution_QC.json",
+      "bytes": 274,
+      "sha256": "0890aa34fe684b0e5fc49be816f34d61e2eeb76e892412ae566daa2fe7c7909a"
+    },
+    {
+      "path": "validation/QC_Reports/Corrected_Annotation_Numerical_Reconciliation.json",
+      "bytes": 5322,
+      "sha256": "a24c21a9d92f61ac971931c21661cb1be61afb063aceee0f4dc7b3d5d7813ad4"
+    },
+    {
+      "path": "validation/QC_Reports/Integrated_Evidence_Execution_QC.json",
+      "bytes": 101,
+      "sha256": "3426d81b8447affea743a8cefdc2abd3f5d155c88cc5c93ee8b6a98c101ca0b4"
+    },
+    {
+      "path": "validation/QC_Reports/Integrated_Evidence_Numerical_Reconciliation.json",
+      "bytes": 1762,
+      "sha256": "ecb4035a4b0e33e7a4a31b95f2f3a0c8819226875180772cb6330cea26638699"
+    },
+    {
+      "path": "validation/QC_Reports/Pilot_FASTQ_Integrity_QC.json",
+      "bytes": 1701,
+      "sha256": "ca179d222a97b0a3baaed4fbaf7eaf46b89de5c5175065cd1ce15c214db6a1b5"
+    },
+    {
+      "path": "validation/QC_Reports/STAR_Alignment_Execution_QC.json",
+      "bytes": 152,
+      "sha256": "2514116e4a99294b1080f198a74cd5278aca9197147ba93713da0db154427b77"
+    },
+    {
+      "path": "validation/QC_Reports/STAR_Alignment_Numerical_Reconciliation.json",
+      "bytes": 1625,
+      "sha256": "c388d8c782e3a00d7589910692824cac06bc8447b9cc51a1aedf2a87afa8449d"
+    },
+    {
+      "path": "validation/QC_Reports/STAR_Index_Restoration_QC.json",
+      "bytes": 5358,
+      "sha256": "ee1ca243ede4825123ad96b3974c868a671fc23f293f23232017ee7343c77ca1"
+    },
+    {
+      "path": "validation/QC_Reports/STAR_Manifest_Discrepancy_Resolution.json",
+      "bytes": 779,
+      "sha256": "3394d2cdb798d1da0e418f60edf801e7871dc0f8587d2e636122fe32073ac187"
+    },
+    {
+      "path": "validation/QC_Reports/Transcript_Evidence_Execution_QC.json",
+      "bytes": 441,
+      "sha256": "5509b1a0323d89ca80b8606d203ffa6f1d800d81ff6c04124af1c78bedf11558"
+    },
+    {
+      "path": "validation/QC_Reports/Transcript_Evidence_Numerical_Reconciliation.json",
+      "bytes": 3902,
+      "sha256": "d295f5f11a3c3cc4b191405329dcd2cbde3b07e776a761867751875c7aad5659"
+    },
+    {
+      "path": "validation/QC_Reports/Upstream_Read_Analysis_QC.json",
+      "bytes": 577,
+      "sha256": "1cdd8abceecdf603e9584de68124bcf5005ff58255c06f390a334d54ebfb69ef"
+    },
+    {
+      "path": "validation/QC_Reports/Upstream_Read_Numerical_Reconciliation.json",
+      "bytes": 3441,
+      "sha256": "b4e7877a9e63a2cee04d79b5802073fb1a21ecf5f8db99db4c101fb655dc41f5"
+    },
+    {
+      "path": "validation/README.md",
+      "bytes": 515,
+      "sha256": "9fc371e5ae340a84b2584e9d35d69f287a4f21a7457218424efddd447b68f38e"
+    }
+  ]
+}

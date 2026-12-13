@@ -1,0 +1,1 @@
+Infrastructure patch only. URL normalization, exact run set checks, mate synchronization, source and GTF hashes added. Python compilation and helper smoke tests passed; no live retrieval or full upstream execution tested. intervaltree pin is provisional. Original extraction provenance manifest retained as historical record.
