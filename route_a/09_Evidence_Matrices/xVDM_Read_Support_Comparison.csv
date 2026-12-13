@@ -1,0 +1,3 @@
+Chemistry,UEI_nodes_ge2_reads_pct,UEI_nodes_ge3_reads_pct,cDNA_hubs_ge2_reads_pct,cDNA_hubs_below2_reads_pct,Limitation
+VDM,81.29496402877697,70.86330935251799,86.79245283018868,13.207547169811317,Ratios of published median counts; not embryo-level median fractions.
+xVDM,55.21739130434783,40.14492753623188,34.66257668711656,65.33742331288343,Ratios of published median counts; not embryo-level median fractions.
