@@ -1,0 +1,104 @@
+[
+  {
+    "cell": 46,
+    "script": "046_metadata.py",
+    "original_sha256": "7c434093ecf3a6b1cffdcea7d6953ef6139714516c9dbc0b7af3d88a2ba94091",
+    "portable_sha256": "f7fe22daa08e4415df7dab06f6c756708ba8fb009ce0574e321ee70113db13cc"
+  },
+  {
+    "cell": 48,
+    "script": "048_fastq.py",
+    "original_sha256": "93df2e43b98caaf44d44375376145efa420e9e15e4e1b68c8420c60ccf3dacac",
+    "portable_sha256": "d9484dad0d13f91edf0b7b1900fc695c3ee04bbdf20533ba5cec263b50fc318c"
+  },
+  {
+    "cell": 50,
+    "script": "050_architecture.py",
+    "original_sha256": "3accb9360a9dec37a216b7e048a327b9087f256cd8f4db5983a2c2c171a47c47",
+    "portable_sha256": "29c3dc4d97abd3656c6264f663742baeaf6d696b876646e6429e276a5c4d6a99"
+  },
+  {
+    "cell": 52,
+    "script": "052_polya.py",
+    "original_sha256": "c8c96fd59f7ea541a4722c23cf71099c152b04a817ecdd56682337f565e7b59e",
+    "portable_sha256": "c2e4088b6888fa67843b7a811d46be8ade58aa762cfc1e2d1f1dcfb48e93dcf5"
+  },
+  {
+    "cell": 58,
+    "script": "058_homopolymer.py",
+    "original_sha256": "68fab84480d3981908be9f8f15c67fc8de410ebc36ebac414adb0dbb0887d0ca",
+    "portable_sha256": "adc472d554fd444832c04702c53317dfdc475a95830e0cf265ede6aec959e7ef"
+  },
+  {
+    "cell": 70,
+    "script": "070_reference.py",
+    "original_sha256": "755040f45d80d8a14605c47fae07f917256ae54ab36d0343b6df43b30361d97a",
+    "portable_sha256": "cb836b240d40f34bc2b80960a43561d861191b10a9b60d410651513ad9361015"
+  },
+  {
+    "cell": 72,
+    "script": "072_compatibility.py",
+    "original_sha256": "145065695c7be22c8b26390823e21de03768e843f82b535aaf7ba5db0fbe191e",
+    "portable_sha256": "18a3e5c3ed2c3782a956f1fcca72b7cb4620e9bd50c8b928313b8eb1ad3df9c8"
+  },
+  {
+    "cell": 74,
+    "script": "074_index.py",
+    "original_sha256": "eafd1170c2a1c0b72560395b906df3c396859e1b279faa6fba8a29a1ad2677b9",
+    "portable_sha256": "947bc6cdb0802789de1414d10ebfe285c63ddd71bd0e9d17ce7e5ca7d54604f1"
+  },
+  {
+    "cell": 83,
+    "script": "083_inserts.py",
+    "original_sha256": "c3103571c0f39696f8fdddb0bcf3768611ee348228963ee9976e178cf94e5ed7",
+    "portable_sha256": "03ec6ca769d275599a1126418132dac1aa12f143b94f7418297e4e0c88e915d5"
+  },
+  {
+    "cell": 85,
+    "script": "085_align.py",
+    "original_sha256": "10eea420cdd578029c91f6c6e1a7603a3a650890ff1f6374ed2a8a7c918cda27",
+    "portable_sha256": "bf1ce237a46109fcb3b734d9ffada10cf8c9c5152b6311f3303fcd47f1a71cdf"
+  },
+  {
+    "cell": 87,
+    "script": "087_confidence.py",
+    "original_sha256": "1a68bd79afc542e7fb2bac34139f25edf23ab273e7e1ce88f7a595e530704499",
+    "portable_sha256": "2875e25c5cae5f25551536efdc9c7e68cc1015cf6653906aea6676adf25af42a"
+  },
+  {
+    "cell": 89,
+    "script": "089_parent.py",
+    "original_sha256": "5e888bd5de1a47ad9d52496fc75ecd74d9c4c71fae64c85a6b20560572f875de",
+    "portable_sha256": "07b8b13268bf762582483ab52018dd1a5a65fcceabb65e3d143fef355fb2c49d"
+  },
+  {
+    "cell": 91,
+    "script": "091_annotation.py",
+    "original_sha256": "011f312dd13f27aab0e55b65095cdccb99384a46ad59708c61181c3322fd5650",
+    "portable_sha256": "b4b3cdcda842f009d01e55b2868f7b660bd58504fd2e47d9d84d62c83ffe6516"
+  },
+  {
+    "cell": 93,
+    "script": "093_genes.py",
+    "original_sha256": "dcefedb09248b5c1b0af43e959d6b6cc04eb47d20b16a8528a69f17a6fea284f",
+    "portable_sha256": "a7cdce62a89d385a536f164c54c625e3d89e484ee3f2eca6d710d348f8660e84"
+  },
+  {
+    "cell": 95,
+    "script": "095_depth.py",
+    "original_sha256": "edd5177c0b5b64cbc8bc67f2266345a83a134e9428c1559732721e1a1e5e373d",
+    "portable_sha256": "c016d67d95cc20c0fd12c27e9081a82a71d024b87b5f453d62bed4add4f0ce16"
+  },
+  {
+    "cell": 97,
+    "script": "097_junctions.py",
+    "original_sha256": "96ec1c02cb9403087458ca08b4a47a24f1606f96e103673162db9c0f5721e415",
+    "portable_sha256": "56c9f9a95c3711de81a0496cbd2db68a6deeb2b13f76d756755e43e6fa6bbec8"
+  },
+  {
+    "cell": 102,
+    "script": "102_integrate.py",
+    "original_sha256": "464e97637a88713c4bf7b917217943b0570ca42c92841035a099c94b8a2d4ec5",
+    "portable_sha256": "3a2b6d99ae85d5cce77fd0179f1b8214987f2599c7e576afe6d44e0ea082455c"
+  }
+]
