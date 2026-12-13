@@ -15,3 +15,7 @@ Published titles and software links checked against supplied article and preprin
 ## Final editorial update
 
 The assessment cover, footers, first reference and release paragraph were updated; the glossary now carries attribution and licensing. Earlier review-copy statements above are historical. No analytical scripts, evidence tables or figures were changed. Live acquisition remains unverified.
+
+## Publication wording and upload verification
+
+The pre-release statements above are historical. The GitHub ZIP downloaded after the first four commits contained 109 files, all byte-identical to the upload package; only .gitignore was missing and was subsequently reported committed by the author. Final post-edit verification is pending. Live acquisition and independent legal clearance remain unverified.

@@ -1,5 +1,5 @@
 {
-  "scope": "1.0.0 private upload package; excludes manifest itself",
+  "scope": "Version 1.0.0 repository files; excludes manifest itself",
   "files": [
     {
       "path": ".gitignore",
@@ -8,8 +8,8 @@
     },
     {
       "path": "ASSEMBLY_STATUS.md",
-      "bytes": 314,
-      "sha256": "20920ffce0cd8e86629bc82e92f5a565fc0cf9101f44348ad4d269d1c4eaea84"
+      "bytes": 385,
+      "sha256": "62a4b195a8328156a0ad14308bbd92c4a20165e0b8f4885347ffe503a733c1fb"
     },
     {
       "path": "CITATION.cff",
@@ -48,8 +48,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3460,
-      "sha256": "308c92264f1ac25d81f7089383fa1644f268e556fa610d8292746ad81bbed7bb"
+      "bytes": 3441,
+      "sha256": "818a690c98d66cc98254b815a858c0a5a6a36d0ddc2bd42d8e82dc42f7dcd63a"
     },
     {
       "path": "REFERENCES.md",
@@ -58,13 +58,13 @@
     },
     {
       "path": "RELEASE_AUDIT.md",
-      "bytes": 2276,
-      "sha256": "a601114c0e58ebaf14cac0806d27a2b8731d48fc0cfb420308d30f57e76efdb1"
+      "bytes": 2684,
+      "sha256": "819aed10e0f3da89c0ce4e1e00aa9d36f5f7df0f96566058bba8d6f14d4e7cbb"
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "bytes": 2434,
-      "sha256": "b5cdb4714b271c9fa0dd645529bc0758f34591adb8a6b5795db020a312bbb5a8"
+      "bytes": 2460,
+      "sha256": "4055399d2e0d0024c03885cdbb29497870ab76f0403b19f81749ada36318ef83"
     },
     {
       "path": "VALIDATION_PATCH.md",

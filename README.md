@@ -16,7 +16,7 @@ Independent critical assessment of VDM and cross-linked VDM (xVDM), based on pub
 
 The assessment distinguishes anatomical resemblance, molecular localization accuracy, transcript representation and biological or clinical utility. Only selected molecular representation and sequence-level properties are evaluated quantitatively here. See METHODS.md, LIMITATIONS.md, FIGURE_CAPTIONS.md, DATA_DICTIONARY.md and REFERENCES.md.
 
-Route A regenerates figures from supplied derived tables; its recorded validation reports six pixel-identical PNGs. Route B reproduced the twelve analytical stages from preserved pilot FASTQ inputs and a verified prebuilt STAR index. Fresh acquisition and index generation were not independently rerun. The consolidated validation recorded PASS with no unresolved analytical discrepancies. See REPRODUCIBILITY.md. This version 1.0.0 publication candidate retains separate `route_a/` and `route_b/` execution roots. See [ASSEMBLY_STATUS.md](ASSEMBLY_STATUS.md) for outstanding validation and release gates.
+Route A regenerates figures from supplied derived tables; its recorded validation reports six pixel-identical PNGs. Route B reproduced the twelve analytical stages from preserved pilot FASTQ inputs and a verified prebuilt STAR index. Fresh acquisition and index generation were not independently rerun. The consolidated validation recorded PASS with no unresolved analytical discrepancies. See REPRODUCIBILITY.md. This version 1.0.0 retains separate `route_a/` and `route_b/` execution roots. See [ASSEMBLY_STATUS.md](ASSEMBLY_STATUS.md) for documented validation scope and limitations.
 
 ## License and citation
 See [LICENSE.md](LICENSE.md) and [CITATION.cff](CITATION.cff). Companion PDFs are in `docs/`.

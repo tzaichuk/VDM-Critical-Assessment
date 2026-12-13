@@ -13,5 +13,5 @@ In `route_b/`, install its requirements, STAR 2.7.11b and gzip. Follow the twelv
 
 Reference downloads are available under the Ensembl release 109 fasta/danio_rerio/dna and gtf/danio_rerio directories. Recorded hashes identify analyzed files, not independently verified publisher checksums. Published repository URLs are listed in REFERENCES.md; exact archive commits and live acquisition availability remain unverified. Do not substitute a newer archive silently.
 
-## Release gates
+## Verification and release considerations
 Reconcile upstream output against supplied specimen-level and pooled evidence; verify environment versions and input acquisition; inspect final figures; retain correction and original QC evidence; screen files for raw sequences, private paths and third-party source excerpts. Public release and license require author approval. Raw FASTQ, SAM, reference files, indexes and publisher PDFs are excluded from the intended repository.
